@@ -22,7 +22,7 @@
   <p class="eyebrow">Privacy Policy</p>
   <h1>Your journal stays yours.</h1>
   <p class="intro">This policy explains what OhMyCatch keeps on your device, which permissions are optional, and when outside services are used.</p>
-  <p class="meta">Applies to OhMyCatch iOS &amp; Android (features vary by version and platform) · Last updated November 5, 2026</p>
+  <p class="meta">Applies to OhMyCatch iOS &amp; Android (features vary by version and platform) · Last updated November 25, 2026</p>
   <div class="card">
 <p>This Privacy Policy describes how OhMyCatch handles user data across all supported mobile operating systems (including iOS and Android) and app release 1.4.0 and later local-first releases.</p>
 <h2>Who we are</h2>
@@ -48,6 +48,7 @@
 <tr><td>Precise location (When In Use / Foreground)</td><td>Show your position, record selected catch locations, and answer a user-initiated Drift Bottle nearby question</td></tr>
 <tr><td>Camera</td><td>Take catch photos</td></tr>
 <tr><td>Photo Library / Media Access</td><td>Attach existing photos, read selected photo dates and locations to prefill catch details, or save catch cards to your photo library</td></tr>
+<tr><td>Notifications</td><td>Deliver optional public release or service notices when you choose to enable them</td></tr>
 </table>
 <p>You can deny any permission. Core journaling still works without location or photos; related features are limited until you allow them.</p>
 <h2>Selected photo metadata</h2>
@@ -60,7 +61,9 @@
 <p>Drift Bottle is an optional, user-initiated AI assistant. When you send a message, OhMyCatch forwards the message and an anonymous service identifier through our Cloudflare-hosted Agent service to DeepSeek, our AI processing provider. To answer questions about your own catches, the app may also send only the relevant fields requested for that turn, such as species, catch date, weight, length, location label, and notes. The complete catch database is not automatically uploaded. Proposed changes require your confirmation before they are saved locally.</p>
 <p>If you ask about places or fish nearby, Drift Bottle may request your current foreground location through the device's location permission. When permission is granted, exact latitude/longitude, location accuracy, and available location context can be sent for that turn without rounding. Denying location does not prevent ordinary chat. Exact coordinates stored on catch records are not automatically sent as catch-history context, although location labels and relevant notes may be shared for the query.</p>
 <p>If you submit photos to Drift Bottle, the selected images are prepared as sanitized JPEGs with embedded EXIF metadata removed, temporarily stored in private Cloudflare R2 storage and sent to the AI provider to process your request. Available photo capture facts, including a photo's coordinates or place label when provided, may be stored with its attachment reference. These chat attachments normally expire after 24 hours and are subject to scheduled deletion; this is separate from the AI Fish ID photo-retention schedule above.</p>
-<p>Our service stores a pseudonymous principal identifier, bounded usage/expense records, and an AI reply cache used to recover a recently completed turn (normally cleared after 24 hours). Some accounting and abuse-prevention records are retained longer. Diagnostic capture enabled for TestFlight, development or other authorized test-channel requests can additionally record the full messages, model replies, and provider exchanges in Cloudflare D1 for up to 15 days before scheduled deletion. This diagnostic capture is not the same as the bounded product analytics described below.</p>
+<p>Our service stores a pseudonymous principal identifier, bounded usage/expense records, and an AI reply cache used to recover a recently completed turn (normally cleared after 24 hours). Free accounts include up to 5 Drift Bottle chat messages per UTC day; an active subscription lifts the daily message cap while cost and safety protections still apply. Some accounting and abuse-prevention records are retained longer. Diagnostic capture enabled for TestFlight, development or other authorized test-channel requests can additionally record the full messages, model replies, and provider exchanges in Cloudflare D1 for up to 15 days before scheduled deletion. This diagnostic capture is not the same as the bounded product analytics described below.</p>
+<h2>Notifications</h2>
+<p>Notifications are optional and off until you turn them on. If you enable them, the app creates an installation identifier and registers an Expo push token, together with your time zone, app language, and app version, with the OhMyCatch notice service. This registration is bound to the same anonymous service identity used for quota and entitlements, so a notice can reach the right installation. The token is never written to logs or shown in the app. Turning the Settings switch off, switching accounts, or deleting the account revokes the registration and clears the stored token. You can also deny or revoke notification permission in iOS Settings; every other feature keeps working.</p>
 <h2>Subscriptions and In-App Purchases</h2>
 <p>OhMyCatch offers optional auto-renewable subscriptions (such as AI Fish ID and eligible Drift Bottle features) billed through Apple's App Store In-App Purchase system (StoreKit). All financial transactions, payments, renewals, and cancellations are handled directly by Apple.</p>
 <p>OhMyCatch stores only anonymous cryptographic receipt data and anonymous session tokens in your device's secure Keychain to verify your subscription access. We do not receive, collect, or store payment card numbers, billing addresses, or bank details.</p>
@@ -70,14 +73,14 @@
 <h2>Network use</h2>
 <p>Except for user-initiated AI Fish ID and Drift Bottle requests described above, OhMyCatch does not automatically sync or upload your complete catch journal, photos, notes or saved fishing locations to an OhMyCatch backend. Those optional requests may transmit the relevant portions of your content and location. System map tiles and geocoding may be served by Apple or Google under their own terms; they are separate from our Cloudflare and DeepSeek services.</p>
 <h2>Anonymous product analytics</h2>
-<p>Non-development builds may send bounded product-interaction events to PostHog using a persistent anonymous installation identifier. Events describe actions such as app opening, catch creation and collection counts, AI recognition and subscription attempts, paywall views, Catch Card exports, and coarse Drift Bottle usage (chat opened, turns started/ended, tool execution outcomes and proposed record changes). PostHog may also receive ordinary SDK app/device metadata, such as platform, version and locale. This is product analytics, not advertising or cross-app tracking.</p>
-<p>PostHog analytics exclude chat message text, model reasoning, individual catch notes, exact locations, photo bytes/URIs, and web-search queries. We disable automatic screen/touch capture, session replay, automatic lifecycle reporting, remote feature flags and crash collection. Separately, our Cloudflare service records bounded Agent usage and search metrics under a pseudonymous service principal to enforce quotas, account for cost, and understand reliability. Those service records are not joined with the PostHog installation ID; the principal-scoped telemetry is retained until deletion of the anonymous service identity, while accounting ledgers may be retained longer. Test-channel raw diagnostic capture is disclosed separately above.</p>
+<p>Non-development builds may send bounded product-interaction events to PostHog using a persistent anonymous installation identifier (which may be linked with a one-way HMAC pseudonymous analytics ID derived from your anonymous service principal when AI features are used). Events describe actions such as app opening, catch creation and collection counts, AI recognition and subscription attempts, paywall views, Catch Card exports, and coarse Drift Bottle usage (chat opened, turns started/ended, tool execution outcomes and proposed record changes). PostHog may also receive ordinary SDK app/device metadata, such as platform, version, locale, and coarse IP-derived city/region/country location. This is product analytics, not advertising or cross-app tracking.</p>
+<p>PostHog analytics exclude chat message text, model reasoning, individual catch notes, exact GPS coordinates, photo bytes/URIs, and web-search queries. We disable automatic screen/touch capture, session replay, automatic lifecycle reporting, remote feature flags and crash collection. Separately, our Cloudflare service records bounded Agent usage and search metrics under a pseudonymous service principal to enforce quotas, account for cost, and understand reliability. Principal-scoped raw Agent telemetry is retained until deletion of the anonymous service identity, while accounting ledgers may be retained longer. Test-channel raw diagnostic capture is disclosed separately above.</p>
 <h2>Sharing you initiate</h2>
 <p>If you export, share, or save a catch card or photo, that image leaves the app under your control (for example Messages, Photos, or another app you choose). We cannot recall images you already shared outside OhMyCatch.</p>
 <h2>Children</h2>
 <p>OhMyCatch is not directed at children under 13. Do not use the app to store someone else’s personal information without an appropriate basis to do so.</p>
 <h2>Data deletion</h2>
-<p>Delete individual catches and attached photos in the app when the controls are available, or uninstall OhMyCatch to remove the remaining local app data from the device. This does not automatically erase Cloudflare or PostHog records. Temporary AI media and reply caches are subject to the expiry and cleanup processes described above. Principal-scoped Agent telemetry is erased on deletion of that anonymous service identity, whereas some transaction, quota and security ledgers may remain for accounting and fraud prevention.</p>
+<p>Delete individual catches and attached photos in the app when the controls are available, or uninstall OhMyCatch to remove the remaining local app data from the device. This does not automatically erase Cloudflare or PostHog records. Temporary AI media and reply caches are subject to the expiry and cleanup processes described above. Deleting an anonymous service identity permanently erases associated raw Agent telemetry and push installation registrations, whereas some transaction, quota and security ledgers may remain for accounting, audit compliance, and fraud prevention.</p>
 <p>To request access, review or deletion of service-side information, email <a href="mailto:sx4490550@gmail.com?subject=OhMyCatch%20Privacy">sx4490550@gmail.com</a> with “Privacy” in the subject. We may need information sufficient to locate the relevant pseudonymous service record and will explain any records that cannot immediately be deleted.</p>
 <h2>Changes</h2>
 <p>If OhMyCatch changes its accounts, cloud sync, analytics, permissions, or other data practices, we will update this Privacy Policy and App Store / Play Store privacy disclosures before those changes ship.</p>
@@ -90,7 +93,7 @@
   <p class="eyebrow">隐私政策</p>
   <h1>你的日记永远属于你。</h1>
   <p class="intro">本政策说明 OhMyCatch 在你的设备上保存哪些内容、哪些权限是可选的、以及何时会使用外部服务。</p>
-  <p class="meta">适用于 OhMyCatch iOS 与 Android（功能随版本和平台有所不同）· 最后更新：2026 年 11 月 5 日</p>
+  <p class="meta">适用于 OhMyCatch iOS 与 Android（功能随版本和平台有所不同）· 最后更新：2026 年 11 月 25 日</p>
   <div class="card">
 <p>本隐私政策说明 OhMyCatch 在所有受支持的移动操作系统（包括 iOS 和 Android）以及 1.4.0 及后续本地优先版本中如何处理用户数据。</p>
 <h2>我们是谁</h2>
@@ -116,6 +119,7 @@
 <tr><td>精确位置（使用时 / 前台）</td><td>在地图上显示位置、记录你选择的渔获地点，并用于回答你主动发起的漂流瓶「附近」问题</td></tr>
 <tr><td>相机</td><td>拍摄渔获照片</td></tr>
 <tr><td>相册 / 媒体访问</td><td>附加已有照片、读取所选照片的日期和地点以预填渔获详情，或将渔获卡片保存到相册</td></tr>
+<tr><td>通知</td><td>在你选择开启后投递可选的版本发布或服务通知</td></tr>
 </table>
 <p>你可以拒绝任何权限。没有位置或照片，核心日记功能仍然可用；相关功能会在允许权限后恢复。</p>
 <h2>所选照片的元数据</h2>
@@ -128,7 +132,9 @@
 <p>漂流瓶是由用户主动使用的可选 AI 助手。发送消息时，OhMyCatch 会通过托管于 Cloudflare 的 Agent 服务，将消息和匿名服务标识发送给 AI 处理提供商 DeepSeek。你询问自己的渔获时，应用可能仅发送该轮问题需要的相关字段，例如鱼种、钓获日期、重量、长度、地点标签及备注。不会自动上传完整渔获数据库。AI 提议的记录修改须经你确认后才会在本地保存。</p>
 <p>当你询问「附近」的地点或鱼种时，漂流瓶可能通过设备权限请求当前前台位置。获得授权后，该轮请求可能发送未经取整的准确经纬度、定位精度及可用的位置上下文。拒绝定位不影响一般聊天。保存在渔获记录中的精确坐标不会仅因查询历史而自动发送，但相关地点标签和备注可能按问题需要传输。</p>
 <p>如果你向漂流瓶提交照片，选定图片会被处理成清除内嵌 EXIF 元数据的 JPEG，临时保存在 Cloudflare R2 私有存储，并提供给 AI 处理服务用于回答请求。可用的照片拍摄事实（包括提供时的坐标或地点标签）可能随附件引用一同保存。这类聊天附件一般在 24 小时后到期，并由定时清理任务删除；不同于上文 AI 鱼种识别照片的保存周期。</p>
-<p>服务端会保存假名化的服务主体标识、有限的用量与成本账本，以及用于恢复近期回复的 AI 答案缓存（通常在 24 小时后清除）。部分核算及防滥用记录保存时间更长。对 TestFlight、开发或其他允许的测试通道开启的诊断采集，还可能把完整消息、模型回复和供应商请求/响应存入 Cloudflare D1，最多保留 15 天，之后由定时任务删除。此诊断记录不同于下文的有限产品分析数据。</p>
+<p>服务端会保存假名化的服务主体标识、有限的用量与成本账本，以及用于恢复近期回复的 AI 答案缓存（通常在 24 小时后清除）。免费账号每个 UTC 日最多发送 5 条漂流瓶消息；有效订阅解除每日上限，同时仍适用成本与安全保护。部分核算及防滥用记录保存时间更长。对 TestFlight、开发或其他允许的测试通道开启的诊断采集，还可能把完整消息、模型回复和供应商请求/响应存入 Cloudflare D1，最多保留 15 天，之后由定时任务删除。此诊断记录不同于下文的有限产品分析数据。</p>
+<h2>通知</h2>
+<p>通知默认关闭，由你主动选择开启。开启后，应用会生成安装标识符，并将 Expo 推送令牌（Push Token）连同你的时区、应用语言和应用版本注册到 OhMyCatch 通知服务。该注册绑定到用于配额与订阅权益的同一匿名服务身份，以便将通知送达正确设备；令牌绝不会写入日志或在应用内展示。关闭设置页通知开关、切换账号或删除账号均会撤销注册并清空已存储的令牌；你也可随时在 iOS 系统设置中关闭通知权限，其余功能不受影响。</p>
 <h2>应用内购买与自动续期订阅</h2>
 <p>OhMyCatch 通过 Apple App Store 应用内购买系统（StoreKit）提供可选的自动续期订阅（如 AI 鱼种识别与符合条件的漂流瓶功能）。所有金融交易、扣费结算、续期及取消均由 Apple 直接处理。</p>
 <p>OhMyCatch 仅在设备的安全钥匙串（Keychain）中本地存储匿名的加密收据数据和会话令牌，用于验证你的订阅权限。我们不会接收、收集或存储支付卡号、账单地址或任何银行信息。</p>
@@ -138,14 +144,14 @@
 <h2>网络使用</h2>
 <p>除上文所述由用户主动触发的 AI 鱼种识别和漂流瓶请求外，OhMyCatch 不会自动同步或上传你的完整渔获日记、照片、备注或保存的钓点位置到我们的后端。上述可选请求可能传输与你的要求有关的部分内容及位置。系统地图瓦片和地理编码服务可能由 Apple 或 Google 按其各自条款处理，与我们的 Cloudflare 和 DeepSeek 服务不同。</p>
 <h2>匿名产品分析</h2>
-<p>非开发版本可能向 PostHog 发送有限的产品交互事件，并以持久的匿名安装标识进行归集。事件可能包括应用启动、渔获创建和收藏数量、AI 识别与订阅尝试、付费墙展示、渔获卡片导出，以及漂流瓶的粗粒度使用情况（打开聊天、回合开始/结束、工具执行结果和待确认的记录提议）。PostHog 还可能收到平台、版本、语言等通常的 SDK 应用/设备元数据。这属于产品分析，不用于广告或跨应用跟踪。</p>
-<p>PostHog 分析不包含聊天正文、模型推理、单条渔获备注、精确位置、图片内容或 URI、网页搜索词。我们关闭了自动屏幕/触摸采集、会话重放、自动生命周期上报、远程功能开关和崩溃采集。另一方面，Cloudflare 服务会按假名化服务主体记录有限的 Agent 使用和搜索指标，以执行额度限制、核算成本并分析可靠性。这些记录不会与 PostHog 安装标识关联；主体维度的原始遥测保留至匿名服务身份删除，部分成本账本可能保留更久。测试通道的完整诊断采集已在上文单独说明。</p>
+<p>非开发版本可能向 PostHog 发送有限的产品交互事件，并以持久的匿名安装标识归集（使用 AI 功能时，可能与基于匿名服务主体派生的单向 HMAC 假名分析标识关联）。事件可能包括应用启动、渔获创建和收藏数量、AI 识别与订阅尝试、付费墙展示、渔获卡片导出，以及漂流瓶的粗粒度使用情况（打开聊天、回合开始/结束、工具执行结果和待确认的记录提议）。PostHog 还可能收到平台、版本、语言等通常的 SDK 元数据以及由请求 IP 解析的城市/地区/国家粗粒度位置。这属于产品分析，不用于广告或跨应用跟踪。</p>
+<p>PostHog 分析不包含聊天正文、模型推理、单条渔获备注、精确 GPS 坐标、图片内容或 URI、网页搜索词。我们关闭了自动屏幕/触摸采集、会话重放、自动生命周期上报、远程功能开关和崩溃采集。另一方面，Cloudflare 服务会按假名化服务主体记录有限的 Agent 使用和搜索指标，以执行额度限制、核算成本并分析可靠性。主体维度的原始 Agent 遥测保留至匿名服务身份删除，部分成本账本可能保留更久。测试通道的完整诊断采集已在上文单独说明。</p>
 <h2>你主动发起的分享</h2>
 <p>如果你导出、分享或保存渔获卡片或照片，该图片在你的控制下离开应用（例如通过“信息”、相册或其他你选择的应用）。我们无法撤回你已经在 OhMyCatch 之外分享的图片。</p>
 <h2>儿童</h2>
 <p>OhMyCatch 并非面向 13 岁以下儿童。请勿在没有适当依据的情况下使用本应用存储他人的个人信息。</p>
 <h2>数据删除</h2>
-<p>你可以在应用提供入口时删除单条渔获及其照片，或卸载 OhMyCatch 移除设备上剩余的应用本地数据。这些操作不会自动清除 Cloudflare 或 PostHog 中的全部记录。临时 AI 媒体和回复缓存按上文所述的到期及清理机制处理。删除匿名服务身份时会清除以该主体为索引的 Agent 遥测；部分交易、额度及安全账本可能因核算与防欺诈需要保留更久。</p>
+<p>你可以在应用提供入口时删除单条渔获及其照片，或卸载 OhMyCatch 移除设备上剩余的应用本地数据。这些操作不会自动清除 Cloudflare 或 PostHog 中的全部记录。临时 AI 媒体和回复缓存按上文所述的到期及清理机制处理。删除匿名服务身份会永久清除相关的原始 Agent 遥测与推送安装注册；部分交易、额度及安全账本可能因核算、审计合规与防欺诈需要保留更久。</p>
 <p>如需查阅、审查或请求删除服务端信息，请发送邮件至 <a href="mailto:sx4490550@gmail.com?subject=OhMyCatch%20Privacy">sx4490550@gmail.com</a>，并在主题中注明“Privacy”。我们可能需要足以定位相关假名化服务记录的信息，并会说明无法立即删除的记录及原因。</p>
 <h2>变更</h2>
 <p>如果 OhMyCatch 更改账户、云同步、分析、权限或其他数据处理方式，我们会在这些变更上线前更新本隐私政策以及 App Store / Play Store 隐私披露。</p>
