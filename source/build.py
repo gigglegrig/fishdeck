@@ -8,6 +8,7 @@ HERE = Path(__file__).resolve().parent
 OUT = HERE.parent / 'docs'
 BASE = 'https://gigglegrig.github.io/fishdeck/'
 IOS = 'https://apps.apple.com/app/id6791821376'
+IOS_CAMPAIGN = 'https://apps.apple.com/app/apple-store/id6791821376?pt=129178318&ct=omc_website&mt=8'
 PLAY = 'https://play.google.com/store/apps/details?id=com.gigglegrig.ohmycatch'
 MAIL = 'sx4490550@gmail.com'
 GUIDES = json.loads((HERE / 'guides.json').read_text())
@@ -88,7 +89,7 @@ class Site:
         ref = urlencode({'referrer': f'utm_source=ohmycatch&utm_medium=website&utm_campaign={slug}_{self.lang}'})
         play = e(PLAY + '&' + ref)
         return f"""<div class="stores">
-<a class="appstore" href="{IOS}"><img src="{self.assets}apple-{self.lang}.svg" alt="{t('Download OhMyCatch on the App Store','在 App Store 下载 OhMyCatch')}" height="48" width="{131 if self.zh else 144}"></a>
+<a class="appstore" href="{e(IOS_CAMPAIGN)}"><img src="{self.assets}apple-{self.lang}.svg" alt="{t('Download OhMyCatch on the App Store','在 App Store 下载 OhMyCatch')}" height="48" width="{131 if self.zh else 144}"></a>
 <a class="playstore" href="{play}"><img src="{self.assets}play-{self.lang}.png" alt="{t('Get OhMyCatch on Google Play','在 Google Play 下载 OhMyCatch')}" height="250" width="646"></a></div>"""
 
     def phone(self, screen, lazy=False):
