@@ -1,0 +1,209 @@
+[
+  {
+    "slug": "fishing-spots",
+    "en": {
+      "label": "Fishing spots",
+      "title": "How do I find fishing spots near me?",
+      "answer": "Open the map in OhMyCatch. Zoom in on a lake or river and tap a marker to see the fishing spot.",
+      "steps": [
+        [
+          "Find the water",
+          "Tap the location button or drag the map to a familiar shoreline."
+        ],
+        [
+          "Check the layers",
+          "Open the layers menu and make sure Explore waters is on."
+        ],
+        [
+          "Pick a spot",
+          "Tap a marker for details. If you catch a fish there, start a record from the spot."
+        ]
+      ],
+      "tip": "Two spots can look close on the map and be a long drive apart. Check which bank each one is on.",
+      "question": "Why don’t I see any fishing spots?",
+      "reply": "With Explore waters on, zoom in or try another stretch of shoreline. Some areas have no spots mapped yet."
+    },
+    "zh": {
+      "label": "找钓点",
+      "title": "怎么找附近的钓点？",
+      "answer": "打开 OhMyCatch 的地图，放大附近的湖岸或河道，点开标记就能查看钓点。",
+      "steps": [
+        [
+          "找到水边",
+          "点定位按钮回到当前位置，也可以把地图拖到你熟悉的那片水域。"
+        ],
+        [
+          "看看图层",
+          "打开地图的图层菜单，确认「探索水域」已开启。"
+        ],
+        [
+          "挑个钓点",
+          "点开标记看看介绍。钓到鱼后，可以直接从这里记一笔。"
+        ]
+      ],
+      "tip": "两个钓点看着很近，隔着一条河可能就得绕很远。出发前看看它们各在哪一岸。",
+      "question": "地图上怎么没看到钓点？",
+      "reply": "打开「探索水域」后，试着再放大一点，或沿岸挪一挪地图。有些地方还没标出钓点。"
+    },
+    "sources": [
+      "https://apps.apple.com/us/app/ohmycatch-fishing-spots-log/id6791821376",
+      "https://play.google.com/store/apps/details?id=com.gigglegrig.ohmycatch",
+      "https://gigglegrig.github.io/fishdeck/privacy.html"
+    ]
+  },
+  {
+    "slug": "private-fishing-log",
+    "en": {
+      "label": "Fishing log",
+      "title": "How do I turn photos into a private fishing log?",
+      "answer": "Import one photo or a batch in OhMyCatch. It saves your log on your phone without publishing your photos or fishing spots.",
+      "steps": [
+        [
+          "Start at the Pier",
+          "For one catch, tap Photos. To bring in several photos at once, tap Dave’s speech bubble."
+        ],
+        [
+          "Pick one photo per catch",
+          "For a batch, choose Add Catch, then Add from Photos. Select the photos you’d like to log."
+        ],
+        [
+          "Check each entry",
+          "Choose the species, check the date and location, then save. You can also add length and weight."
+        ]
+      ],
+      "tip": "Took three photos of the same fish? Pick your favorite. Each photo in a batch creates a separate entry.",
+      "question": "Does my photo leave my phone if I use Fish ID?",
+      "reply": "Yes. Fish ID sends the photo and any available capture time and coordinates to an online service. To skip this, choose the species yourself."
+    },
+    "zh": {
+      "label": "记录鱼获",
+      "title": "怎么用照片记录鱼获，又不公开钓点？",
+      "answer": "在 OhMyCatch 里，你可以用一张照片记一条鱼，也可以批量导入。记录保存在手机上，点保存不会公开照片或钓点。",
+      "steps": [
+        [
+          "从码头开始",
+          "只记一条，直接点「相册」。要一次导入多张照片，点水獭 Dave 的对话气泡。"
+        ],
+        [
+          "选好照片",
+          "批量导入时，点「记录渔获」，再选「从照片添加」。每条鱼选一张照片。"
+        ],
+        [
+          "核对后保存",
+          "选好鱼种，看看日期和地点对不对。量过体长、体重，也可以一起记下。"
+        ]
+      ],
+      "tip": "同一条鱼拍了好几张？挑最喜欢的那张就好。批量导入时，每张照片都会单独记一条。",
+      "question": "用识鱼功能时，照片会传到网上吗？",
+      "reply": "会。识鱼服务会收到你选的照片，以及照片里已有的拍摄时间和坐标。你也可以自己选鱼种，跳过识别。"
+    },
+    "sources": [
+      "https://apps.apple.com/us/app/ohmycatch-fishing-spots-log/id6791821376",
+      "https://play.google.com/store/apps/details?id=com.gigglegrig.ohmycatch",
+      "https://gigglegrig.github.io/fishdeck/privacy.html"
+    ]
+  },
+  {
+    "slug": "ask-dave",
+    "en": {
+      "label": "Dave the otter",
+      "title": "What does Dave write to me about?",
+      "answer": "Dave is your AI fishing buddy in OhMyCatch. The day after you log your first rainbow trout, he might send you a letter about it. A year later, he may bring up that same fish again.",
+      "steps": [
+        [
+          "Stop by the Pier",
+          "Check Dave’s speech bubble. He might already be talking about your recent catches or the length of your biggest trout."
+        ],
+        [
+          "Open a letter",
+          "Tap the bubble or open a letter in Drift Bottle. If Dave writes about trout spawning in streams, try asking when the young swim down to the lake."
+        ],
+        [
+          "Pick up the conversation",
+          "Edit the suggested question or ask your own. Tap Send when you’re ready. When View log appears, tap it to check the original entry."
+        ]
+      ],
+      "tip": "Want Dave to ask how fishing went? Tell him when to check in. To see letters on your lock screen, enable letter notifications and allow notifications on your phone.",
+      "question": "What did I catch last spring?",
+      "reply": "Ask Dave that question and he can look back through your fishing log by season. To narrow it down, try “What did I catch on Lake Erie last spring?”"
+    },
+    "zh": {
+      "label": "水獭 Dave",
+      "title": "Dave 会主动和我聊什么？",
+      "answer": "水獭 Dave 是 OhMyCatch 里的 AI 钓友。第一次记下虹鳟，第二天他可能就会写信来。等到来年这一天，他还可能提起你当时的发现。",
+      "steps": [
+        [
+          "到码头打个招呼",
+          "Dave 有时会先说起你最近钓的鱼，连最长的那条有多长都记得。点他的气泡就能聊。"
+        ],
+        [
+          "打开漂流瓶",
+          "读读 Dave 寄来的信。他说湖里的虹鳟常回溪流产卵，你可以接着问「小鱼什么时候游回湖里？」"
+        ],
+        [
+          "接着往下聊",
+          "把输入框里的问题改成你想问的，点发送。想核对鱼获，看到「看记录」时点一下就行。"
+        ]
+      ],
+      "tip": "想让 Dave 晚点问问今天钓得怎么样？直接和他约个时间。锁屏收信需要开启来信通知，并允许手机显示通知。",
+      "question": "去年春天，我钓到了什么鱼？",
+      "reply": "把这句话发给 Dave，他会按时间翻你的记录。还记得湖名的话，试试问「去年春天，我在伊利湖钓到了什么？」"
+    },
+    "sources": [
+      "https://apps.apple.com/us/app/ohmycatch-fishing-spots-log/id6791821376",
+      "https://play.google.com/store/apps/details?id=com.gigglegrig.ohmycatch",
+      "https://gigglegrig.github.io/fishdeck/privacy.html"
+    ]
+  },
+  {
+    "slug": "fish-tank",
+    "en": {
+      "label": "Fish Tank",
+      "title": "How do I fill my tank with fish I’ve seen?",
+      "answer": "Each new species you log in OhMyCatch joins your virtual aquarium. A fish you spot under the dock counts just as much as one you catch.",
+      "steps": [
+        [
+          "Add your first fish",
+          "Tap Log at the Pier. Choose the species, check the date and save. You can leave the photo out."
+        ],
+        [
+          "Tap the glass",
+          "Open Aquarium, then Fish Tank. Tap a fish as it swims by to see its name and record count. As your collection grows, swipe left or right to see more."
+        ],
+        [
+          "Pick a day to revisit",
+          "Tap the count to find a photo or fishing spot. Choose View species for an illustrated guide to where that fish lives."
+        ]
+      ],
+      "tip": "See the beaver in the apron? Give him a tap and watch him nod.",
+      "question": "I logged two rainbow trout. Why is there only one in my tank?",
+      "reply": "Each species appears once. Tap the rainbow trout and then View 2 records to see both entries."
+    },
+    "zh": {
+      "label": "鱼缸",
+      "title": "怎样养一缸自己见过的鱼？",
+      "answer": "在 OhMyCatch 里，每记下一种新鱼，鱼缸里就多一条。钓到的算，从栈桥上看到的也算。",
+      "steps": [
+        [
+          "给第一条鱼安个家",
+          "在「码头」点「手动记」，选好鱼种，核对日期后保存。没有照片也可以。"
+        ],
+        [
+          "隔着玻璃点点它",
+          "打开「水族馆」里的「鱼缸」。点一条游过的鱼，看看它叫什么，你记过几次。鱼多了，左右滑动就能接着看。"
+        ],
+        [
+          "挑一天回去看看",
+          "点记录次数，翻看那天的照片和钓点。想知道这种鱼住在哪里，点「打开物种页」看看图鉴。"
+        ]
+      ],
+      "tip": "留意缸边那只系着围裙的海狸。点点它，它会点头回应你。",
+      "question": "记了两次虹鳟，怎么只游来一条？",
+      "reply": "每个鱼种在缸里只出现一次。点这条虹鳟，再点下方的记录次数，两次的鱼获都在。"
+    },
+    "sources": [
+      "https://apps.apple.com/us/app/ohmycatch-fishing-spots-log/id6791821376",
+      "https://play.google.com/store/apps/details?id=com.gigglegrig.ohmycatch"
+    ]
+  }
+]

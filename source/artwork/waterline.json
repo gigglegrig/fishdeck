@@ -1,0 +1,65 @@
+{
+  "conversion": "Sharp 0.35.3. Full-pose animation cels. Pixel rectangles [left, top, width, height], then proportional Lanczos3 to output width. WebP Q92 alpha 95 effort 6. Backdrop JPEG Q91 4:4:4.",
+  "images": [
+    {
+      "id": "hello",
+      "tool": "image_gen__imagegen",
+      "output": "exec-45bf3f96-ae21-45d2-a757-8418d7e07883.png",
+      "transparent": true,
+      "references": [
+        {
+          "file": "ios/OhMyCatch/DaveHarbor/pier.jpg",
+          "sha256": "5518a9825096851bde27bddd0094523f737015bcbc1ff5f6640c20b96c8f998d"
+        }
+      ],
+      "original": "assets/harbor/waterline/hello.png",
+      "prompt": "assets/harbor/waterline/hello.prompt.txt",
+      "originalSHA256": "9972315286ec577efe5f12041b6a0cb35f427e097dcd4cbe56a951146d6fd64b",
+      "promptSHA256": "486b6489d285aa648a44f715b3037bef8d8785c0dc41149ca7199a348b5f3e67",
+      "variants": [
+        {
+          "file": "ios/OhMyCatch/DaveHarbor/hello-0.webp",
+          "rect": [
+            64,
+            0,
+            424,
+            512
+          ],
+          "width": 424,
+          "height": 512,
+          "sha256": "bfc1e925631b5822c7214197e1281226eb649e1a9e8b6b9b671d0c7eb1fb9810"
+        }
+      ]
+    },
+    {
+      "id": "watch",
+      "tool": "image_gen__imagegen",
+      "output": "exec-33ece980-f2bb-417e-a7f2-24edb63bc1f6.png",
+      "transparent": true,
+      "references": [
+        {
+          "file": "ios/OhMyCatch/DaveHarbor/saved.jpg",
+          "sha256": "28f4099321d83ceec59dbbd2814e936ef35ec29eefc6db31c2f3302fd936500f"
+        }
+      ],
+      "original": "assets/harbor/waterline/watch.png",
+      "prompt": "assets/harbor/waterline/watch.prompt.txt",
+      "originalSHA256": "5548e4442265a12772b28cd6a6626b8cce7a6a44c5038da65eab3a661af6fe18",
+      "promptSHA256": "bc7699255dddc603a720ade3c98e2b090db7f52a2936b162a3db1f70ace88a1e",
+      "variants": [
+        {
+          "file": "ios/OhMyCatch/DaveHarbor/watch-0.webp",
+          "rect": [
+            12,
+            4,
+            504,
+            516
+          ],
+          "width": 372,
+          "height": 381,
+          "sha256": "e12b969b6a54d64c0a6bbee7ad5341426f2dee6328db1bcfc8917bd4bed16c60"
+        }
+      ]
+    }
+  ]
+}

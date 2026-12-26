@@ -1,0 +1,35 @@
+[
+  {
+    "id": "action_letter_notifications",
+    "tool": "Codex ImageGen",
+    "prompt": "A NEW tiny OhMyCatch Letter Notifications app icon. Render one isolated closed envelope like a small real warm cream ceramic charm with a terracotta wax seal. Front three-quarter view, very broad readable silhouette, restrained colors, original tactile soft clay miniature, small premium craft object aesthetic. NO glow, NO bloom, NO vignette, NO backdrop, NO shadow beyond the object, NO outline or rim lighting. Hard clean alpha cutout directly at the physical edge. Every pixel outside the envelope must be 0-alpha fully transparent. Keep generous fully transparent padding around all four sides. No words, symbols on seal, brand marks, decorative props, or other elements. Square icon composition.",
+    "original": "assets/icons/acnh/originals/action_letter_notifications.png",
+    "originalSha256": "b5fb296a2dd7937448789a9840176f82a003ef7fe128dfccde96863be2f712ec",
+    "runtime": "assets/icons/acnh/action_letter_notifications.png",
+    "runtimeSha256": "43386f4d346ee60982588f3d6ea71ee77baf522c6900df5d761604a9767a564f",
+    "iosRuntime": "ios/OhMyCatch/Images.xcassets/action_letter_notifications.imageset/action_letter_notifications.png",
+    "iosRuntimeSha256": "43386f4d346ee60982588f3d6ea71ee77baf522c6900df5d761604a9767a564f"
+  },
+  {
+    "id": "action_globe",
+    "tool": "Codex ImageGen",
+    "prompt": "Exactly one brand-new original OhMyCatch native mobile functional icon. A small tactile lakeside miniature, broad rounded natural craft materials, gentle daylight from upper left, matte, minimal texture and simple high-clarity silhouette readable at 17 pixels. Square composition centered with ample fully transparent padding all around. Genuine transparent RGBA, no glow, shadow outside the object, backdrop, decorations, border around the image, logo, branded fish, line art or extra props. Subject: One rounded sea-glass globe, blue water with a single simplified moss-green shape and no labels, no stand.",
+    "original": "assets/icons/acnh/originals/action_globe.png",
+    "originalSha256": "62803ddb4dcd32b6fa04e514b9618fc7c3f5a5e999d46522f9830aced5531408",
+    "runtime": "assets/icons/acnh/action_globe.png",
+    "runtimeSha256": "30f18afe72e286a7966bf7c5277a74a8c9d6ab236211c367545fe47d7994ee05",
+    "iosRuntime": "ios/OhMyCatch/Images.xcassets/action_globe.imageset/action_globe.png",
+    "iosRuntimeSha256": "30f18afe72e286a7966bf7c5277a74a8c9d6ab236211c367545fe47d7994ee05"
+  },
+  {
+    "id": "action_note",
+    "tool": "Codex ImageGen",
+    "prompt": "Exactly one brand-new original OhMyCatch native mobile functional icon. A small tactile lakeside miniature, broad rounded natural craft materials, gentle daylight from upper left, matte, minimal texture and simple high-clarity silhouette readable at 17 pixels. Square composition centered with ample fully transparent padding all around. Genuine transparent RGBA, no glow, shadow outside the object, backdrop, decorations, border around the image, logo, branded fish, line art or extra props. Subject: One single soft cream folded-corner note sheet with two shallow muted sage ruled marks, no legible writing.",
+    "original": "assets/icons/acnh/originals/action_note.png",
+    "originalSha256": "3a034255f3e1dc861807f2b660a8c0a54ac392bd6f0bcf2c04b97c058f111eca",
+    "runtime": "assets/icons/acnh/action_note.png",
+    "runtimeSha256": "374b087aabe9c384263a1bcb2b873f52781b8b64833a04eb907db1b920bccc57",
+    "iosRuntime": "ios/OhMyCatch/Images.xcassets/action_note.imageset/action_note.png",
+    "iosRuntimeSha256": "374b087aabe9c384263a1bcb2b873f52781b8b64833a04eb907db1b920bccc57"
+  }
+]
