@@ -1,0 +1,251 @@
+{
+  "scope": "Owner-supplied OhMyCatch app and App Store media. Paths relative to the app release source. The 12 raw captures in v1.8.0 and v1.8.1 are byte identical. The media pack capture record identifies Release 148, iPhone 17 Pro simulator. No newly generated illustrations used.",
+  "palette": {
+    "path": "src/design/lakeside.json",
+    "sha256": "51be3957a45c8596eab8d722e936fcf15a96725edf3fcd6f02b90b97f2453f73"
+  },
+  "items": {
+    "dave-en.webp": {
+      "source": "docs/release/app-store/v1.8.0/screenshots/source/en-US/01-pier.png",
+      "source_sha256": "398d62401b69efc9df5ea8dbe1a0d073d6d8b464dba738d5ff935f15d351c342",
+      "operation": "WebP 600 px, complete UI, unframed source",
+      "output_sha256": "4729133af26a1631c6c6160b9d17f91dd8d1947ee58fa434fdfd101fc6c16f22",
+      "record": "source/artwork/capture-notes.md"
+    },
+    "tank-en.webp": {
+      "source": "docs/release/app-store/v1.8.0/screenshots/source/en-US/02-tank.png",
+      "source_sha256": "9e163db576bdb4cc4b753779c7b47a9b5cdf6c01c784c1f246184b4701c92879",
+      "operation": "WebP 600 px, complete UI, unframed source",
+      "output_sha256": "fc6a06e5756590501e650fa2c830b2ca56cba63144da423db63a4c7989f73314",
+      "record": "source/artwork/capture-notes.md"
+    },
+    "city-en.webp": {
+      "source": "docs/release/app-store/v1.8.0/screenshots/source/en-US/03-map-city.png",
+      "source_sha256": "ab9fa3506bbc8c1f9044ef165c196388ee5a309455ded2c52fd06ff44a4b665e",
+      "operation": "WebP 600 px, complete UI, unframed source",
+      "output_sha256": "c4bb532808898dcd828e600a443d04d5f3425cee4b99c6670d6bfbfba5cc6ef9",
+      "record": "source/artwork/capture-notes.md"
+    },
+    "map-en.webp": {
+      "source": "docs/release/app-store/v1.8.0/screenshots/source/en-US/04-map.png",
+      "source_sha256": "56e218d11be195ae7e5e53dc32fe13e7d8bc608559503c7cfa1433051a649dce",
+      "operation": "WebP 600 px, complete UI, unframed source",
+      "output_sha256": "a2779934230e30af1e6d9eefd318ba241b45df55808b44ff82452143f4c6e290",
+      "record": "source/artwork/capture-notes.md"
+    },
+    "trout-en.webp": {
+      "source": "docs/release/app-store/v1.8.0/screenshots/source/en-US/06-encyclopedia.png",
+      "source_sha256": "1e8d96b0aae3c93774ec39703cf345a8b71306bd5693462e424507a60ed0353a",
+      "operation": "WebP 600 px, complete UI, unframed source",
+      "output_sha256": "6204cbb0b3dcd5322676ed18a1c4657b31ec46f827d1449f1cf589d94c17c700",
+      "record": "source/artwork/capture-notes.md"
+    },
+    "record-en.webp": {
+      "source": "docs/release/app-store/v1.8.0/screenshots/source/en-US/08-catch-detail.png",
+      "source_sha256": "353033f987ac027081c1c548cf4edc9ec627879a856750617af2c3f7916c4c3a",
+      "operation": "WebP 600 px, complete UI, unframed source",
+      "output_sha256": "cff37968f933aa7c4413484b6c85b96806190b93749a8a5101406dcb1cb52e56",
+      "record": "source/artwork/capture-notes.md"
+    },
+    "demo-en.mp4": {
+      "source": "docs/release/app-store/v1.8.0/previews/en-US/app-preview-first.mp4",
+      "source_sha256": "9cc514f18cd03a85931f06fe4826fb54b645106d3f5c45ff0bc30ab9fd69c187",
+      "operation": "15 seconds, H.264, 664x1440, silent track removed",
+      "output_sha256": "3963c6f3a01c7d35fd0b7c23d0abbf06952604e0dd59a1c5a154620adfd5c8a5",
+      "record": "source/artwork/capture-notes.md"
+    },
+    "dave-zh.webp": {
+      "source": "docs/release/app-store/v1.8.0/screenshots/source/zh-Hans/01-pier.png",
+      "source_sha256": "40f95fb6ae3cfac3f92218f648e09d4347a713cd3abcfbfb236c3706486317d9",
+      "operation": "WebP 600 px, complete UI, unframed source",
+      "output_sha256": "12de41eda141d3355dbd5c3b08556283d0617015a37eb44ac36bd25cdadda7ca",
+      "record": "source/artwork/capture-notes.md"
+    },
+    "tank-zh.webp": {
+      "source": "docs/release/app-store/v1.8.0/screenshots/source/zh-Hans/02-tank.png",
+      "source_sha256": "bb1508edc28f3e9ee30e2ed287396b55bb9e1e17390e1edcf7c3edda8b7926e2",
+      "operation": "WebP 600 px, complete UI, unframed source",
+      "output_sha256": "e14b758f2b7d0e4d1972b40f17e7cb5c3cf81c2c389fde0bd8372ab24a67aec1",
+      "record": "source/artwork/capture-notes.md"
+    },
+    "city-zh.webp": {
+      "source": "docs/release/app-store/v1.8.0/screenshots/source/zh-Hans/03-map-city.png",
+      "source_sha256": "b7dad58085801de2a42a7f868e1c412571931e9794d924746f501b1d8130845b",
+      "operation": "WebP 600 px, complete UI, unframed source",
+      "output_sha256": "08bc5f4e5e60e8fea9eb434000b4fccc58f909e93fda5efecab97f7c10b0d170",
+      "record": "source/artwork/capture-notes.md"
+    },
+    "map-zh.webp": {
+      "source": "docs/release/app-store/v1.8.0/screenshots/source/zh-Hans/04-map.png",
+      "source_sha256": "341ec033f4da6ed378f514dfd612544a7adb2c3eed4c83939ebea5f49bf80b55",
+      "operation": "WebP 600 px, complete UI, unframed source",
+      "output_sha256": "dac1ab27af44f3d7b39716e0747fdc2110b8accbd3ac7f68c53c5115f324979c",
+      "record": "source/artwork/capture-notes.md"
+    },
+    "trout-zh.webp": {
+      "source": "docs/release/app-store/v1.8.0/screenshots/source/zh-Hans/06-encyclopedia.png",
+      "source_sha256": "579b3cae3b6b063141771467e50ef3843a67f35868f94b2b40355df529172bba",
+      "operation": "WebP 600 px, complete UI, unframed source",
+      "output_sha256": "aec7fc066076dcc1cf3abac03ef4a00047aae4040a291ab1f563e8ef88059acb",
+      "record": "source/artwork/capture-notes.md"
+    },
+    "record-zh.webp": {
+      "source": "docs/release/app-store/v1.8.0/screenshots/source/zh-Hans/08-catch-detail.png",
+      "source_sha256": "9bd8e9b73efa55f8ef7bc320affb6be7d19c28d4ad19a39ab00d126a4e9b022f",
+      "operation": "WebP 600 px, complete UI, unframed source",
+      "output_sha256": "fd390abaa8bbf97ca209fb4e95443dea822e13ad0e3f34c0186b3d48cd69de55",
+      "record": "source/artwork/capture-notes.md"
+    },
+    "demo-zh.mp4": {
+      "source": "docs/release/app-store/v1.8.0/previews/zh-Hans/app-preview-first.mp4",
+      "source_sha256": "e5f2280ee4284a39ea7a3f86bd5e45ab65a2971bcde1a944440bb0d2919c2db3",
+      "operation": "15 seconds, H.264, 664x1440, silent track removed",
+      "output_sha256": "5bb2569dd438f2cb4503e0fec619ea8ec2b5c243323eb6d7db6e4f0bdc4770df",
+      "record": "source/artwork/capture-notes.md"
+    },
+    "mark.webp": {
+      "source": "assets/icon.png",
+      "source_sha256": "32e82e80cb3fffd65eb5649e2f3d22219b15513bdad95d169f9e7f29b6ed9069",
+      "operation": "WebP 144 px",
+      "output_sha256": "da1051f3c28047f28e1627615cf44b1d44ff536d5c75585533cdf1d311ebd85e"
+    },
+    "nav_catches.webp": {
+      "source": "assets/icons/acnh/nav_catches.png",
+      "source_sha256": "1d79302e6ce0a63af7f319fa476f5a0376f192d16648caa56579e49e6b57b068",
+      "operation": "WebP 128 px",
+      "output_sha256": "30813bba5859206fa51bbdd0d5f71e8155ec831d7177e5e46282d3c140507ba1",
+      "record": "source/artwork/navigation-provenance.md"
+    },
+    "nav_map.webp": {
+      "source": "assets/icons/acnh/nav_map.png",
+      "source_sha256": "49c44343357456b75737c12be5171e8a6c2f754f6361ee066a862d2c2aaba6ad",
+      "operation": "WebP 128 px",
+      "output_sha256": "9e502f81c01e90d0e9b68a2a77fcd0dc96a1d30dccc685187d558e6ed594c3d5",
+      "record": "source/artwork/navigation-provenance.md"
+    },
+    "nav_fishdex.webp": {
+      "source": "assets/icons/acnh/nav_fishdex.png",
+      "source_sha256": "8a8c906ac681ec1a259f4af2def9e6967f56847633fa46d1fead5e1647bb843b",
+      "operation": "WebP 128 px",
+      "output_sha256": "dc757c6b21ce0b4fd2322f421788a7824fdb287e43183801006bc78bcf1d6078",
+      "record": "source/artwork/navigation-provenance.md"
+    },
+    "action_globe.webp": {
+      "source": "assets/icons/acnh/action_globe.png",
+      "source_sha256": "30f18afe72e286a7966bf7c5277a74a8c9d6ab236211c367545fe47d7994ee05",
+      "operation": "WebP 128 px",
+      "output_sha256": "675f897fb580cd9dc457a76ef4f9994e8f71af9e60fb3799d6c70c7bd32eaba8",
+      "record": "source/artwork/action-icons-provenance.json"
+    },
+    "action_note.webp": {
+      "source": "assets/icons/acnh/action_note.png",
+      "source_sha256": "374b087aabe9c384263a1bcb2b873f52781b8b64833a04eb907db1b920bccc57",
+      "operation": "WebP 128 px",
+      "output_sha256": "8fc7ecfa33f29f2b317e194647e1c08b4ceecf1ce6266db41689604dde814d79",
+      "record": "source/artwork/action-icons-provenance.json"
+    },
+    "action_letter_notifications.webp": {
+      "source": "assets/icons/acnh/action_letter_notifications.png",
+      "source_sha256": "43386f4d346ee60982588f3d6ea71ee77baf522c6900df5d761604a9767a564f",
+      "operation": "WebP 128 px",
+      "output_sha256": "3e51d6e4f00241fbab070db47df391fb1625f158324dd79cdc4500741f46dbe4",
+      "record": "source/artwork/action-icons-provenance.json"
+    },
+    "best_catch_medal.webp": {
+      "source": "assets/icons/acnh/best_catch_medal.png",
+      "source_sha256": "98f7fb8af33a8844cce6b9b11fd4395aed57ffc87428a9c4348645e598c6fae5",
+      "operation": "WebP 128 px",
+      "output_sha256": "8f345d78534b608446a6d3e66673e07569511edd57d832a4fb7eecbadeabd2ec",
+      "record": "source/artwork/best_catch_medal.provenance.md"
+    },
+    "camera_retro.webp": {
+      "source": "assets/icons/acnh/camera_retro.png",
+      "source_sha256": "7ae3186ac6d41ceba2bfd0aa80a072f3a6d05d4c9164ee5659767e960179dd50",
+      "operation": "WebP 128 px",
+      "output_sha256": "9942f9306ad3c5b2808acf872486decc9937bf49c6b7d011b92f510cd8e86d9b",
+      "record": "source/artwork/provenance.md"
+    },
+    "aquarium.webp": {
+      "source": "assets/icons/acnh/aquarium.png",
+      "source_sha256": "3c121068ace83ea642173e3463a9bf72d14635cd8ed8587bb9fba3fd2c7b6d87",
+      "operation": "WebP 128 px",
+      "output_sha256": "0bfb9155dab86e33d29dda8a363fe69258e7db6c332648008a2c6414049c880a",
+      "record": "source/artwork/aquarium.prompt.txt"
+    },
+    "watch-0.webp": {
+      "source": "ios/OhMyCatch/DaveHarbor/watch-0.webp",
+      "source_sha256": "e12b969b6a54d64c0a6bbee7ad5341426f2dee6328db1bcfc8917bd4bed16c60",
+      "operation": "original",
+      "output_sha256": "e12b969b6a54d64c0a6bbee7ad5341426f2dee6328db1bcfc8917bd4bed16c60",
+      "record": "source/artwork/watch.prompt.txt"
+    },
+    "hello-0.webp": {
+      "source": "ios/OhMyCatch/DaveHarbor/hello-0.webp",
+      "source_sha256": "bfc1e925631b5822c7214197e1281226eb649e1a9e8b6b9b671d0c7eb1fb9810",
+      "operation": "original",
+      "output_sha256": "bfc1e925631b5822c7214197e1281226eb649e1a9e8b6b9b671d0c7eb1fb9810",
+      "record": "source/artwork/hello.prompt.txt"
+    },
+    "pier.jpg": {
+      "source": "ios/OhMyCatch/DaveHarbor/pier.jpg",
+      "source_sha256": "5518a9825096851bde27bddd0094523f737015bcbc1ff5f6640c20b96c8f998d",
+      "operation": "original",
+      "output_sha256": "5518a9825096851bde27bddd0094523f737015bcbc1ff5f6640c20b96c8f998d",
+      "record": "source/artwork/pier.prompt.txt"
+    },
+    "sample-dated.jpg": {
+      "source": "assets/fishdeck/species/source/starter_core/rainbow_trout-codex-v1.png",
+      "source_sha256": "1ad9871742948e6538cc46e54fa3a9590bf9b7dca36c8dbb5219c533809029e2",
+      "operation": "JPEG with synthetic dates, mapped sample uses CN Tower",
+      "output_sha256": "b6eac4eef6ec5126bfadb698a47b628e2eff926ce1cb3c7393cdf8b0e5ba9dd2",
+      "record": "source/artwork/prompt_log_starter_core_batch_01.md"
+    },
+    "sample-mapped.jpg": {
+      "source": "assets/fishdeck/species/source/starter_core/bluegill-codex-v1.png",
+      "source_sha256": "2d5817129c3778656d7b9cfd027bc177aec0ef5b1d3d9e3e66d86a3f52638a0f",
+      "operation": "JPEG with synthetic dates, mapped sample uses CN Tower",
+      "output_sha256": "b69a7ff6adacb11ee8d40ca43f3023bfbd79a98c261724dde113c7386f9c4e4f",
+      "record": "source/artwork/prompt_log_starter_core_batch_01.md"
+    },
+    "nunito.woff2": {
+      "source": "assets/fonts/dialogue-preview/Nunito.ttf",
+      "source_sha256": "bb55a5ca5c2042335b3991af27c4d0705d0ef41cac6164ac737fd8f2a1e85207",
+      "operation": "OFL web subset, see source/subset-fonts.py",
+      "output_sha256": "5c3c1f373bb02f6a91f0bf2937e6d9cce6baa3275ef2163f3c148a5702c167cc"
+    },
+    "rounded-hans.woff2": {
+      "source": "assets/fonts/dialogue-preview/ResourceHanRoundedCN-Heavy.ttf",
+      "source_sha256": "dfc757d9c5ae597cac15b12a51a1cee07af500cc8cf7439b243e1bb94b2b1f83",
+      "operation": "OFL web subset, see source/subset-fonts.py",
+      "output_sha256": "f97e3eb3da8d0d3608db8c1fc9c76af69c22e879b67eb4ed1e290b932c1d730f"
+    },
+    "Nunito-OFL.txt": {
+      "source": "assets/fonts/dialogue-preview/Nunito-OFL.txt",
+      "source_sha256": "580df76c95a1ec5ab878ceb25bb3d85c6a076804e9c970c8c6972aea775fdf65",
+      "operation": "original",
+      "output_sha256": "580df76c95a1ec5ab878ceb25bb3d85c6a076804e9c970c8c6972aea775fdf65"
+    },
+    "ResourceHanRounded-LICENSE.txt": {
+      "source": "assets/fonts/dialogue-preview/ResourceHanRounded-LICENSE.txt",
+      "source_sha256": "7abe5f490780cd2fd5a67502b993e244ef87d631fb7b98244e9819ff590da4af",
+      "operation": "original",
+      "output_sha256": "7abe5f490780cd2fd5a67502b993e244ef87d631fb7b98244e9819ff590da4af"
+    },
+    "apple-en.svg": {
+      "source": "https://toolbox.marketingtools.apple.com/api/v2/badges/download-on-the-app-store/black/en-us",
+      "output_sha256": "a26fc5b38380272c92e9019a2eb8b45542a66814b3e2b203772db8904b9fb99f"
+    },
+    "apple-zh.svg": {
+      "source": "https://toolbox.marketingtools.apple.com/api/v2/badges/download-on-the-app-store/black/zh-cn",
+      "output_sha256": "65191b2d1182a194e510b27c9985b1367b60ed6ef565f86fc492f585a27bc932"
+    },
+    "play-en.png": {
+      "source": "https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png",
+      "output_sha256": "f72611e2df8e88204009fd896d05d5e8e83c77009c63943bbffa169559934849"
+    },
+    "play-zh.png": {
+      "source": "https://play.google.com/intl/en_us/badges/static/images/badges/zh-cn_badge_web_generic.png",
+      "output_sha256": "e1522865b98e6969d1af792f0878df36fc09b81d68f043236eb3db462e0a6a68"
+    }
+  }
+}
